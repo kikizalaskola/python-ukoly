@@ -14,6 +14,7 @@ while i < len(teploty):
 print(soucet/ len(teploty))
 #Vypsání posledního prvku
 print(F"Teplota poslední den je: {teploty[len(teploty)-1]}")
+
 #vypsání seznamu pozpátku
 i= len(teploty)
 while i>0:
