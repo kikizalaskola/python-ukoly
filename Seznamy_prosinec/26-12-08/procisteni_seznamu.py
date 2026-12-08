@@ -6,8 +6,8 @@ def vycistit(seznam):
         cislo = seznam[i]
         if cislo < 0:
             seznam.pop(i)
-            i=-1
-        i +=1
+        else:
+            i +=1
 
 def fifo(seznam):
     pocitadlo = 1
@@ -19,7 +19,7 @@ def fifo(seznam):
         pocitadlo +=1
 
 print(cisla)
-fifo(cisla)
+vycistit(cisla)
 print(cisla)
 
 
