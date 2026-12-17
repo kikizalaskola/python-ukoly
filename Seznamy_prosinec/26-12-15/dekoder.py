@@ -1,7 +1,7 @@
 #Kodér z abecedy do morseovky
 
 
-#funkce překládá jedineční znak
+#funkce překládá pouze jeden znak
 def preloz_znak(a, m, z):     #a=abeceda, m=morseovka, z=znak
     i=0
     while i < len(a):
@@ -9,7 +9,7 @@ def preloz_znak(a, m, z):     #a=abeceda, m=morseovka, z=znak
             return m[i]
         i += 1 
 
-#funkce přeloží celou větu
+#funkce přeloží celou větu s pomocí funkce preloz_znak()
 def preloz_vetu (a, m, veta):
     i = 0
     novy_seznam = ""
@@ -22,7 +22,7 @@ def preloz_vetu (a, m, veta):
         i+= 1
     return novy_seznam
 
-#funkce předělá s diakritikou
+#funkce předělá větu s diakritikou na bez diakritiky 
 def odstran_diakritiku(d, bd, text):   #d= seznam s diakritikou, bd= seznam bez diakritiky
     i = 0
     znak = ""
@@ -52,13 +52,11 @@ morseovka = [
         ".-", "-...", "-.-.", "-..", ".", "..-.", "--.", "....", "..", ".---", "-.-", ".-..", "--",
         "-.", "---", ".--.", "--.-", ".-.", "...", "-", "..-", "...-", ".--", "-..-", "-.--", "--.."
     ]
-
+#seznamy s písmenami, které diakritiky mají a seznam bez diakritiky 
 s_diakritikou = [ "Á", "Č", "Ď", "É", "Ě", "Í", "Ň", "Ó", "Ř", "Š", "Ť", "Ú", "Ů", "Ý", "Ž" ] 
 bez_diakritiky = [ "A", "C", "D", "E", "E", "I", "N", "O", "R", "S", "T", "U", "U", "Y", "Z" ]
 
 
-#print(preloz_znak(abeceda, morseovka, "S"))
-#print(preloz_vetu(abeceda, morseovka, "AHOJ SVETE"))
 
 # Hlavní kód
 text = str(input("Zadejte větu: "))
